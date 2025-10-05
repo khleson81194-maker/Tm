@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trung Thu Lung Linh</title>
+  <style>
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial}
+    body{background:radial-gradient(ellipse at 20% 10%,#05122a 0%,#000814 40%,#000000 100%);overflow:hidden;color:#fff}
+    .moon{position:absolute;right:8%;top:6%;width:200px;height:200px;border-radius:50%;background:linear-gradient(180deg,#fff9d6,#fff1a8);box-shadow:0 0 60px 20px rgba(255,245,160,0.12),inset -12px -8px 30px rgba(0,0,0,0.06)}
+    .title{position:absolute;left:50%;top:10%;transform:translateX(-50%);text-align:center}
+    .title h1{margin:0;font-size:48px;color:#ffd98e;text-shadow:0 0 18px rgba(255,204,110,0.35),0 8px 30px rgba(0,0,0,0.6)}
+    .title p{margin:6px 0 0;color:#dfeaf1;opacity:0.9;font-size:20px}
+    #fireworks{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:auto}
+    .lantern{position:absolute;bottom:0;width:44px;height:66px;border-radius:22px;background:linear-gradient(180deg,#ffb67b,#ff6f61);transform-origin:center bottom}
+    .lantern .glow{position:absolute;inset:10px;border-radius:12px;background:radial-gradient(circle at 50% 40%,rgba(255,255,200,0.9),rgba(255,140,100,0.15));filter:blur(6px)}
+    @keyframes floatUp{0%{transform:translateY(0) rotate(-3deg);opacity:0.85}50%{transform:translateY(-30vh) rotate(6deg);opacity:1}100%{transform:translateY(-60vh) rotate(-4deg);opacity:0.4}}
+    .petal{position:absolute;width:18px;height:10px;background:linear-gradient(180deg,#ffafc2,#ff6f9f);border-radius:10px;opacity:0.95}
+    @keyframes fall{0%{transform:translateY(-10vh) rotate(0deg)}100%{transform:translateY(110vh) rotate(720deg)}}
+    .cherry{position:absolute;width:12px;height:12px;border-radius:50%;background:#ffb7d5;animation:fall linear infinite;opacity:0.9}
+    .blink{animation:blink 2.8s ease-in-out infinite}
+    @keyframes blink{0%,40%{opacity:1}45%,55%{opacity:0.35}60%,100%{opacity:1}}
+    .controls{position:fixed;left:16px;top:16px;backdrop-filter:blur(6px);background:rgba(0,0,0,0.28);padding:10px;border-radius:12px}
+    .controls button{background:transparent;border:1px solid rgba(255,255,255,0.08);color:#fff;padding:6px 10px;border-radius:8px;margin-right:6px;cursor:pointer}
+    @media(max-width:640px){.title h1{font-s
